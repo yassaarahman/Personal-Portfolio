@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Yassa Rahman — Back-end Developer &amp; Aspiring Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Yassa Rahman — Back-end Developer and Aspiring Software Engineer building scalable REST APIs and efficient databases with Node.js, Express.js, PostgreSQL, MongoDB, AWS, React, and Next.js."
+  />
+  <meta name="theme-color" content="#090C10" />
+
+  <!-- Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Muhammad Yassa Rahman Home">
+        <span class="brand-prompt" aria-hidden="true">&gt;_</span>
+        <span class="brand-text">yassa<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#architecture">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#api-explorer">API Explorer</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="open-palette-btn"
+          aria-label="Open command palette"
+          title="Quick navigation (Ctrl+K)"
+        >
+          <span class="cmd-label">Jump</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
+        <a
+          href="https://github.com/yassaarahman"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-ghost"
+        >
+          GitHub
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#architecture" class="mobile-nav-link">Stack &amp; Architecture</a>
+        <a href="#projects" class="mobile-nav-link">Featured Projects</a>
+        <a href="#api-explorer" class="mobile-nav-link">Interactive API Explorer</a>
+        <a href="#timeline" class="mobile-nav-link">Experience &amp; Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono">SYSTEM ONLINE</span>
+            <span class="pill-sep" aria-hidden="true">/</span>
+            <span>Remote &middot; Open to Backend &amp; Full-Stack Roles</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Muhammad Yassa Rahman
+          </h1>
+
+          <p class="hero-role">
+            Back-end Developer <span class="role-divider">|</span> Aspiring Software Engineer
+          </p>
+
+          <p class="hero-description">
+            I build <span class="highlight">scalable APIs</span> and
+            <span class="highlight">efficient databases</span>. Focused on clean MVC architecture,
+            reliable REST services with Node.js &amp; Express.js, and responsive full-stack
+            interfaces using React and Next.js.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Inspect Projects</span>
+              <span class="btn-arrow" aria-hidden="true">-&gt;</span>
+            </a>
+            <a href="#api-explorer" class="btn btn-secondary">
+              <span class="mono">$</span> Test API Explorer
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <dl class="hero-telemetry" aria-label="Core engineering metrics">
+            <div class="telemetry-item">
+              <dt class="mono">PRIMARY FOCUS</dt>
+              <dd>REST APIs &amp; DB Design</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt class="mono">CORE RUNTIME</dt>
+              <dd>Node.js / Express.js</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt class="mono">DATA &amp; CLOUD</dt>
+              <dd>PostgreSQL &middot; MongoDB &middot; AWS</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Terminal / API Health Widget -->
+        <div class="hero-terminal-wrap">
+          <div class="terminal-window" role="region" aria-label="Interactive developer status terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title mono">yassa@prod-api: ~/portfolio</span>
+              <span class="health-badge mono">
+                <span class="health-pulse" aria-hidden="true"></span>
+                200 OK
+              </span>
+            </div>
+
+            <div class="terminal-tabs" role="tablist" aria-label="Terminal commands">
+              <button
+                type="button"
+                class="term-tab active"
+                role="tab"
+                aria-selected="true"
+                data-cmd="health"
+              >
+                curl /health
+              </button>
+              <button
+                type="button"
+                class="term-tab"
+                role="tab"
+                aria-selected="false"
+                data-cmd="whoami"
+              >
+                whoami
+              </button>
+              <button
+                type="button"
+                class="term-tab"
+                role="tab"
+                aria-selected="false"
+                data-cmd="stack"
+              >
+                stack --json
+              </button>
+            </div>
+
+            <div class="terminal-body mono" id="hero-terminal-body" aria-live="polite">
+              <!-- Populated by js/app.js -->
+            </div>
+
+            <div class="terminal-footer mono">
+              <span>REST/HTTP &middot; JSON</span>
+              <span id="terminal-latency">latency: 12ms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Backend Architecture & Tech Stack Matrix -->
+    <section class="section" id="architecture" aria-labelledby="arch-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">// 01. SYSTEM ARCHITECTURE &amp; STACK</span>
+          <h2 id="arch-title" class="section-title">Engineering Stack Matrix</h2>
+          <p class="section-subtitle">
+            Structured around server-side reliability, schema efficiency, and modern client delivery.
+          </p>
+        </div>
+
+        <!-- MVC / Request Lifecycle Diagram -->
+        <div class="pipeline-card" aria-label="Backend request lifecycle architecture">
+          <div class="pipeline-header">
+            <span class="mono pipeline-label">REQUEST LIFECYCLE // MVC &amp; REST FLOW</span>
+            <span class="mono pipeline-meta">Stateless &middot; Layered Separation</span>
+          </div>
+          <div class="pipeline-flow">
+            <div class="pipeline-node">
+              <span class="node-tag mono">CLIENT</span>
+              <strong>React / Next.js</strong>
+              <span class="node-sub">HTTP Request (JSON)</span>
+            </div>
+            <div class="pipeline-arrow mono" aria-hidden="true">--&gt;</div>
+            <div class="pipeline-node node-highlight">
+              <span class="node-tag mono">API LAYER</span>
+              <strong>Node.js &amp; Express</strong>
+              <span class="node-sub">Routes, Validation, Auth</span>
+            </div>
+            <div class="pipeline-arrow mono" aria-hidden="true">--&gt;</div>
+            <div class="pipeline-node">
+              <span class="node-tag mono">CONTROLLER</span>
+              <strong>Business Logic</strong>
+              <span class="node-sub">MVC Handlers &amp; Services</span>
+            </div>
+            <div class="pipeline-arrow mono" aria-hidden="true">--&gt;</div>
+            <div class="pipeline-node">
+              <span class="node-tag mono">PERSISTENCE</span>
+              <strong>PostgreSQL / MongoDB</strong>
+              <span class="node-sub">Indexed Queries &amp; AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stack Matrix Cards -->
+        <div class="stack-grid" id="stack-grid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">// 02. PRODUCTION &amp; ENGINEERING WORK</span>
+          <h2 id="projects-title" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Backend-driven applications emphasizing clean MVC boundaries, database modeling, and maintainable APIs.
+          </p>
+        </div>
+
+        <div class="projects-layout" id="projects-grid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive API / Endpoint Explorer -->
+    <section class="section" id="api-explorer" aria-labelledby="api-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">// 03. INTERACTIVE API EXPLORER</span>
+          <h2 id="api-title" class="section-title">Query My Profile via REST</h2>
+          <p class="section-subtitle">
+            Select an endpoint below and fire a simulated request to inspect structured JSON payloads for my profile, stack, projects, and timeline.
+          </p>
+        </div>
+
+        <div class="api-console">
+          <aside class="api-sidebar" aria-label="Available API endpoints">
+            <div class="api-sidebar-head mono">ENDPOINTS (/api/v1)</div>
+            <div class="endpoint-list" id="endpoint-list">
+              <!-- Populated by js/app.js -->
+            </div>
+          </aside>
+
+          <div class="api-main">
+            <div class="api-request-bar">
+              <div class="api-url-box mono">
+                <span class="method-badge method-get" id="api-active-method">GET</span>
+                <span class="api-base">https://api.yassa.dev</span><span id="api-active-path">/api/v1/profile</span>
+              </div>
+              <div class="api-bar-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="send-api-btn">
+                  Send Request
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm mono" id="copy-json-btn">
+                  Copy JSON
+                </button>
+              </div>
+            </div>
+
+            <div class="api-meta-strip mono">
+              <span>Status: <strong class="status-ok" id="api-status-code">200 OK</strong></span>
+              <span>Time: <strong id="api-response-time">14 ms</strong></span>
+              <span>Content-Type: <strong>application/json; charset=utf-8</strong></span>
+            </div>
+
+            <pre class="api-response-code mono" id="api-response-output" tabindex="0" aria-live="polite"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section class="section" id="timeline" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">// 04. COMMIT LOG &amp; MILESTONES</span>
+          <h2 id="timeline-title" class="section-title">Experience &amp; Education</h2>
+          <p class="section-subtitle">
+            Practical industry experience alongside formal computer science foundations.
+          </p>
+        </div>
+
+        <div class="timeline-grid" id="timeline-container">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">// 05. ESTABLISH CONNECTION</span>
+          <h2 id="contact-title" class="section-title">Let's Build Scalable Systems</h2>
+          <p class="section-subtitle">
+            Currently remote and open to back-end &amp; full-stack engineering roles, internships, and collaborative builds.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <div class="contact-card-head">
+              <span class="mono text-accent">DIRECT CHANNELS</span>
+              <span class="availability-tag mono">Remote &middot; Available</span>
+            </div>
+
+            <p class="contact-lead">
+              Have a back-end role, full-stack project, or architecture challenge in mind? Reach out directly via email or connect on GitHub and LinkedIn.
+            </p>
+
+            <div class="contact-links-list">
+              <div class="contact-channel">
+                <div>
+                  <span class="channel-label mono">EMAIL</span>
+                  <a href="mailto:yassaarahman@gmail.com" class="channel-value">
+                    yassaarahman@gmail.com
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm mono"
+                  id="copy-email-btn"
+                  data-email="yassaarahman@gmail.com"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-channel">
+                <div>
+                  <span class="channel-label mono">GITHUB</span>
+                  <a
+                    href="https://github.com/yassaarahman"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    github.com/yassaarahman
+                  </a>
+                </div>
+                <a
+                  href="https://github.com/yassaarahman"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm mono"
+                >
+                  Open
+                </a>
+              </div>
+
+              <div class="contact-channel">
+                <div>
+                  <span class="channel-label mono">LINKEDIN</span>
+                  <a
+                    href="https://www.linkedin.com/in/yassaarahman"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value"
+                  >
+                    linkedin.com/in/yassaarahman
+                  </a>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/yassaarahman"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm mono"
+                >
+                  Open
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contact-form" novalidate>
+            <div class="form-header">
+              <span class="mono text-accent">POST /api/v1/message</span>
+              <span class="mono form-note">Opens your email client</span>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-name" class="mono">name</label>
+              <input
+                id="sender-name"
+                name="name"
+                type="text"
+                placeholder="Jane Doe"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email" class="mono">email</label>
+              <input
+                id="sender-email"
+                name="email"
+                type="email"
+                placeholder="jane@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message" class="mono">payload.message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your team, role, or project..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Dispatch Message -&gt;
+              </button>
+              <span class="form-feedback mono" id="form-feedback" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono footer-copy">
+        &copy; <span id="footer-year"></span> Muhammad Yassa Rahman &middot; Back-end &amp; Full-Stack Developer
+      </p>
+      <div class="footer-links mono">
+        <a href="https://github.com/yassaarahman" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/yassaarahman" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:yassaarahman@gmail.com">Email</a>
+        <a href="#top">Top ^</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Command Palette Modal -->
+  <div class="palette-backdrop" id="command-palette" hidden>
+    <div
+      class="palette-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="palette-title"
+    >
+      <div class="palette-input-wrap">
+        <span class="mono text-accent">&gt;</span>
+        <input
+          type="text"
+          id="palette-input"
+          class="mono"
+          placeholder="Type a command or section (e.g. projects, api, copy email)..."
+          aria-label="Command palette search"
+        />
+        <button type="button" class="btn btn-ghost btn-sm mono" id="close-palette-btn">ESC</button>
+      </div>
+      <div class="palette-title sr-only" id="palette-title">Quick Command Palette</div>
+      <ul class="palette-results" id="palette-results" role="listbox">
+        <!-- Populated by js/app.js -->
+      </ul>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
